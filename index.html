@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+        let fruits = ["apple", "banana"];
+
+        fruits.push("mango")
+        console.log(fruits);
+        
+        fruits.pop()
+        console.log(fruits);
+        
+        fruits.shift()
+        console.log(fruits);
+        
+        fruits.unshift("Kiwi")
+        console.log(fruits);
+        
+        console.log(fruits.includes("Kiwi"));
+        console.log(fruits.indexOf("banana"));
+                
+        let colors = ["red", "green", "blue", "yellow"];
+        console.log(colors);
+        
+
+        console.log(colors.slice(0,2));
+
+        colors.splice(2,1)
+        
+        console.log(colors);
+
+        let animals = ["cat", "dog", "elephant"];
+
+        animals.forEach((val) => {
+            console.log(val);
+        })
+
+        for(let items of animals) {
+            console.log(items);
+        }
+        
+        let numbers = [1, 2, 3, 4, 5];
+
+        let double = numbers.map((num) => {
+            return num * 2
+        })
+
+        console.log(double);
+
+        let even = numbers.filter((num) => {
+            return num % 2 == 0
+        })
+
+        console.log(even);
+
+        let sum = numbers.reduce((a,b) => {
+            return a + b
+        })
+
+        console.log(sum);
+        
+        let words = ["madam", "hello", "level", "world"];
+
+        let palindromes = words.filter((word) => {
+            let reversed = word.split("").reverse().join("")
+
+            return word == reversed
+
+        })
+
+        console.log(palindromes);
+        
+        let prices = [200, 450, 300, 150, 600];
+
+        let total = prices.reduce((a,b) => {
+            return a + b
+        })
+
+        console.log(total);
+
+        let greaterthan300 = prices.filter((price) => {
+            return price > 300
+        })
+
+        console.log(greaterthan300);
+        
+        let GST = prices.map((price) => {
+            return price + price * 0.18
+        })
+
+        console.log(GST);
+
+        let names = ["Ali", "Sara", "Ahmed", "Fatima"];
+
+        names.forEach((val) => {
+            console.log(val.toUpperCase());
+        })
+        
+        let nameStartingWithA = names.filter((name) => {
+            return name.startsWith("A")
+        })
+
+        console.log(nameStartingWithA);
+        
+        let checkSara = names.includes("Sara")
+        console.log(checkSara);
+
+        let nums = [2, 4, 6, 8, 10];
+
+        let addition = nums.reduce((a,b) => {
+            return a + b
+        })
+ 
+        console.log(addition);
+
+        let average = addition / nums.length;
+
+        console.log(average);
+        
+        
+
+
+
+    </script>
+    
+</body>
+</html>
